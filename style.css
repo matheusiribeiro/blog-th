@@ -1,0 +1,79 @@
+header{
+    background-color: rgb(255, 255, 255);
+    margin: 0;
+    border: none;
+    text-align: center;
+    
+}
+body{
+    background-color: rgb(156, 185, 106);
+}
+p{
+    color:  rgb(31, 49, 0);
+}
+
+.cabecalho{
+    background-color: rgb(38, 95, 4);
+    text-align: center;
+    border-radius: 20px;
+    padding: 20px;
+    margin:20px ;
+}
+.tudo{
+    margin: 10px auto;
+    padding: 100px;
+    background-color: white;
+    max-width: 900px;
+    border-radius: 15px;
+}
+.paragrafo{
+    padding: 20px;
+    background-color: white;
+    border: 2px dotted grey;
+    border-radius: 20px;
+    text-align: left;
+    margin: 10px;
+}
+.pagina{
+    border: 2px dotted gray;
+    border-radius: 20px;
+    background-color: rgb(149, 216, 149);
+    padding: 20px;
+    margin: 20px;
+    gap: 20px;
+}
+button{
+    background: rgb(9, 255, 103);
+    color: white;
+    padding: 13px 22px;
+    cursor: pointer;
+    transition: 0.5;
+    opacity: 4;
+}
+button:active{
+    background: gray;
+}
+button:hover{
+    opacity: 0.5;
+}
+input{
+    width: 300px;
+    padding: 10px;
+    border: 2px solid rgb(0, 70, 41);
+    background-color: rgba(6, 250, 116, 0.226);
+}
+.section{
+    width: 200px ;
+    padding: 10px;
+    border: 2px solid gray;
+    background-color:rgb(176, 209, 247) ;
+}
+form{
+    width: 100%;
+    margin: 20px auto;
+    text-align: center;
+}
+a{
+    text-decoration: none ;
+    color: white;
+}
